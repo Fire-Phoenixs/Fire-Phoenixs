@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="82" viewBox="0 0 960 82" role="img" aria-label="kpl-bp-dataset">
+  <line x1="4" y1="0.5" x2="956" y2="0.5" stroke="#E4DDD3" stroke-width="1"/>
+
+  <text x="4" y="34" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Georgia,'Noto Serif SC','Songti SC','STSong',serif" font-size="13" font-style="italic" fill="#A6634B">01</text>
+  <text x="44" y="35" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Georgia,'Noto Serif SC','Songti SC','STSong',serif" font-size="18.5" font-weight="400" letter-spacing="-0.1" fill="#231F1C">kpl-bp-dataset</text>
+  <text x="190" y="34" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#978E83">2019–2026 · 11,141 局</text>
+
+  <circle cx="804" cy="30" r="3.6" fill="#B89D52"/>
+  <text x="815" y="34" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#978E83">JavaScript</text>
+  <g transform="translate(917, 24.5)" stroke="#978E83" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 1.1l1.36 2.75 3.04.44-2.2 2.15.52 3.03-2.72-1.43-2.72 1.43.52-3.03-2.2-2.15 3.04-.44Z"/></g>
+  <text x="933" y="34" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#665F57">9</text>
+
+  <text x="44" y="61" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei UI','Segoe UI',-apple-system,sans-serif" font-size="12.5" fill="#665F57">王者荣耀职业赛事（KPL / 世冠 / 挑杯）逐局 Ban/Pick 数据集，收录 33 项赛事完整 BP 顺序与统计</text>
+</svg>

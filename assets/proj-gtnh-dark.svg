@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="82" viewBox="0 0 960 82" role="img" aria-label="gtnh-flow-planner">
+  <line x1="4" y1="0.5" x2="956" y2="0.5" stroke="#262422" stroke-width="1"/>
+
+  <text x="4" y="34" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Georgia,'Noto Serif SC','Songti SC','STSong',serif" font-size="13" font-style="italic" fill="#C48A72">02</text>
+  <text x="44" y="35" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Georgia,'Noto Serif SC','Songti SC','STSong',serif" font-size="18.5" font-weight="400" letter-spacing="-0.1" fill="#EAE4DA">gtnh-flow-planner</text>
+
+  <circle cx="804" cy="30" r="3.6" fill="#7899B5"/>
+  <text x="815" y="34" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#6D665E">TypeScript</text>
+  <g transform="translate(917, 24.5)" stroke="#6D665E" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 1.1l1.36 2.75 3.04.44-2.2 2.15.52 3.03-2.72-1.43-2.72 1.43.52-3.03-2.2-2.15 3.04-.44Z"/></g>
+  <text x="933" y="34" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#9F978C">2</text>
+
+  <text x="44" y="61" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei UI','Segoe UI',-apple-system,sans-serif" font-size="12.5" fill="#9F978C">GregTech: New Horizons 2.9.2 纯前端产线求解器、3D 共享墙规划与 tick 级模拟器</text>
+</svg>

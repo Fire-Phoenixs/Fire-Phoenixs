@@ -20,10 +20,10 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # 配色与主页视觉统一：亮色一档 + 暗色一档，均为暖橙色阶
+          # 配色与主页暖石/陶土灰视觉统一：亮色暖砂色阶 + 暗色暖炭陶土色阶
           outputs: |
-            dist/github-snake.svg?color_snake=%23E2542A&color_dots=%23EBEDF0,%23FFD9C9,%23FFB494,%23FF8A5C,%23E2542A
-            dist/github-snake-dark.svg?color_snake=%23FF6B35&color_dots=%23161B22,%233D2A1F,%236B3A1E,%23A84E22,%23E2542A
+            dist/github-snake.svg?color_snake=%238F5A45&color_dots=%23F1EDE7,%23E5D7C8,%23D5B9A3,%23C39278,%23AE6E54
+            dist/github-snake-dark.svg?color_snake=%23CFA08B&color_dots=%231A1B1E,%232B2420,%234D382E,%237B5241,%23B0765E
 
       - name: Push to Output Branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
