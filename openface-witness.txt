@@ -1,4 +1,4 @@
 # OpenFace Independent Witness Public Key
-witness_id: firephoenix-cn-01
+witness_id: homelab-cn-01
 ed25519_public_key_hex: 65983a2f6ce2c79c6ae9771f1039ffeb182a35e5b63feb11a8e156942100b712
 operator: https://github.com/Fire-Phoenixs
