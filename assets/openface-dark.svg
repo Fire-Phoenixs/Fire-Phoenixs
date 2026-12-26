@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="96" viewBox="0 0 960 96" role="img" aria-label="OpenFace Independent Witness homelab-cn-01 (8 verified)">
+  <line x1="4" y1="0.5" x2="956" y2="0.5" stroke="#262422" stroke-width="1"/>
+
+  <text x="4" y="34" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Georgia,'Noto Serif SC','Songti SC','STSong',serif" font-size="13" font-style="italic" fill="#C48A72">OF</text>
+  <text x="44" y="35" font-family="'Iowan Old Style','Palatino Linotype','Book Antiqua',Georgia,'Noto Serif SC','Songti SC','STSong',serif" font-size="18.5" font-weight="400" letter-spacing="-0.1" fill="#EAE4DA">OpenFace Witness · homelab-cn-01</text>
+
+  <circle cx="776" cy="30" r="3.6" fill="#7FA883"/>
+  <text x="787" y="34" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#6D665E">Ed25519</text>
+  <g transform="translate(856, 24.5)" stroke="#6D665E" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 1L1.5 2.7v3.1c0 2.5 1.7 4.7 4 5.3 2.3-.6 4-2.8 4-5.3V2.7L5.5 1Z"/><path d="M3.7 5.8l1.2 1.2 2.4-2.4"/></g>
+  <text x="873" y="34" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#9F978C">8 verified</text>
+
+  <text x="44" y="60" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei UI','Segoe UI',-apple-system,sans-serif" font-size="12.5" fill="#9F978C">去中心化开源模型权重永久归档网络独立加密见证节点（全球 3 席之一）与 3.2 TB 做种节点，守护濒危权重</text>
+  <text x="44" y="81" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.8" fill="#6D665E">pubkey 65983a2f…100b712  ·  ap-east  ·  openface-witness.txt  ·  synced 2026-12-26 UTC</text>
+
+  <line x1="4" y1="95.5" x2="956" y2="95.5" stroke="#262422" stroke-width="1"/>
+</svg>

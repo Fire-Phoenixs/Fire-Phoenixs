@@ -30,6 +30,16 @@
 <br>
 
 <div>
+  <a href="https://github.com/Fire-Phoenixs/Fire-Phoenixs/blob/main/openface-witness.txt">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/openface-light.svg">
+      <img src="assets/openface-dark.svg" alt="OpenFace Independent Witness · homelab-cn-01" width="100%">
+    </picture>
+  </a>
+</div>
+
+<br>
+<div>
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fire-Phoenixs/Fire-Phoenixs/output/github-snake.svg">
     <img src="https://raw.githubusercontent.com/Fire-Phoenixs/Fire-Phoenixs/output/github-snake-dark.svg" alt="Contribution graph" width="100%">
